@@ -1,0 +1,95 @@
+{
+    "FOR": "Aggregation",
+    "data": [
+      {
+        "color_codes": ["#5d8aa8", "#ffbf00", "#ff033e"],
+        "enable_color": ["#ffffff", "#000000", "#ffffff"],
+        "deviation": {
+          "FT20_sum": { "dev_percent": "-", "last_value": "-", "second_last_value": "-", "diff_value": "-" },
+          "FT40_sum": { "dev_percent": "-", "last_value": "-", "second_last_value": "-", "diff_value": "-" },
+          "FT45_sum": { "dev_percent": "-", "last_value": "-", "second_last_value": "-", "diff_value": "-" },
+          "BookingNumber_count": { "dev_percent": "-", "last_value": "-", "second_last_value": "-", "diff_value": "-" }
+        },
+        "final_data": [
+          { "MainVessel": "F1D", "FT20_sum": 3, "FT40_sum": 0, "FT45_sum": 0, "BookingNumber_count": 1 },
+          { "MainVessel": "", "FT20_sum": 30, "FT40_sum": 0, "FT45_sum": 0, "BookingNumber_count": 3 },
+          { "MainVessel": "F3J", "FT20_sum": 313, "FT40_sum": 0, "FT45_sum": 0, "BookingNumber_count": 3 },
+          { "MainVessel": "F1Y", "FT20_sum": 133, "FT40_sum": 3, "FT45_sum": 0, "BookingNumber_count": 17 },
+          { "MainVessel": "S1X", "FT20_sum": 1083, "FT40_sum": 15, "FT45_sum": 10, "BookingNumber_count": 124 },
+          { "MainVessel": "B1S", "FT20_sum": 2187, "FT40_sum": 82, "FT45_sum": 5, "BookingNumber_count": 215 },
+          { "MainVessel": "SPAN", "FT20_sum": 2577, "FT40_sum": 83, "FT45_sum": 0, "BookingNumber_count": 419 },
+          { "MainVessel": "Z1Z", "FT20_sum": 2212, "FT40_sum": 122, "FT45_sum": 0, "BookingNumber_count": 516 },
+          { "MainVessel": "WDKA", "FT20_sum": 2138, "FT40_sum": 152, "FT45_sum": 0, "BookingNumber_count": 613 },
+          { "MainVessel": "J1H", "FT20_sum": 4306, "FT40_sum": 201, "FT45_sum": 59, "BookingNumber_count": 615 },
+          { "MainVessel": "F2J", "FT20_sum": 4521, "FT40_sum": 249, "FT45_sum": 64, "BookingNumber_count": 661 },
+          { "MainVessel": "F1J", "FT20_sum": 6742, "FT40_sum": 333, "FT45_sum": 13, "BookingNumber_count": 1198 },
+          { "MainVessel": "A1S", "FT20_sum": 9381, "FT40_sum": 556, "FT45_sum": 4, "BookingNumber_count": 1260 },
+          { "MainVessel": "B1K", "FT20_sum": 11390, "FT40_sum": 586, "FT45_sum": 5, "BookingNumber_count": 1391 }
+        ],
+        "num_stats": {
+          "count": {
+            "FT20_sum": 14,
+            "FT40_sum": 14,
+            "FT45_sum": 14,
+            "BookingNumber_count": 14
+          },
+          "null_count": {
+            "FT20_sum": 0,
+            "FT40_sum": 0,
+            "FT45_sum": 0,
+            "BookingNumber_count": 0
+          },
+          "min": {
+            "FT20_sum": 3,
+            "FT40_sum": 0,
+            "FT45_sum": 0,
+            "BookingNumber_count": 1
+          },
+          "25%": {
+            "FT20_sum": 313,
+            "FT40_sum": 3,
+            "FT45_sum": 0,
+            "BookingNumber_count": 17
+          },
+          "50%": {
+            "FT20_sum": 2212,
+            "FT40_sum": 122,
+            "FT45_sum": 4,
+            "BookingNumber_count": 516
+          },
+          "75%": {
+            "FT20_sum": 4521,
+            "FT40_sum": 249,
+            "FT45_sum": 10,
+            "BookingNumber_count": 661
+          },
+          "max": {
+            "FT20_sum": 11390,
+            "FT40_sum": 586,
+            "FT45_sum": 64,
+            "BookingNumber_count": 1391
+          },
+          "mean": {
+            "FT20_sum": 3358.28571,
+            "FT40_sum": 170.14286,
+            "FT45_sum": 11.42857,
+            "BookingNumber_count": 502.57143
+          },
+          "std": {
+            "FT20_sum": 3578.30087,
+            "FT40_sum": 198.52876,
+            "FT45_sum": 21.63229,
+            "BookingNumber_count": 489.60215
+          },
+          "sum": {
+            "FT20_sum": 47016,
+            "FT40_sum": 2382,
+            "FT45_sum": 160,
+            "BookingNumber_count": 7036
+          }
+        },
+        "unique_values": ["FT20", "FT40", "FT45"]
+      }
+    ],
+    "refresh_date": ""
+  }

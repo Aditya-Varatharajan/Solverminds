@@ -1,0 +1,33 @@
+{
+    "FOR": "Aggregation",
+    "data": [
+      {
+        "final_data": [
+          { "loadcountry": "AE", "Mainvoyage": 1, "code": "AE", "color": "#5d8aa8", "enable_color": "#ffffff" },
+          { "loadcountry": "EG", "Mainvoyage": 669, "code": "EG", "color": "#ff033e", "enable_color": "#ffffff" },
+          { "loadcountry": "IN", "Mainvoyage": 3609, "code": "IN", "color": "#008000", "enable_color": "#ffffff" },
+          { "loadcountry": "IQ", "Mainvoyage": 138, "code": "IQ", "color": "#4b0082", "enable_color": "#ffffff" },
+          { "loadcountry": "JO", "Mainvoyage": 497, "code": "JO", "color": "#2c1608", "enable_color": "#ffffff" },
+          { "loadcountry": "MY", "Mainvoyage": 2, "code": "MY", "color": "#ff9966", "enable_color": "#000000" },
+          { "loadcountry": "OM", "Mainvoyage": 14, "code": "OM", "color": "#00ffff", "enable_color": "#000000" },
+          { "loadcountry": "SA", "Mainvoyage": 1997, "code": "SA", "color": "#fdee00", "enable_color": "#000000" },
+          { "loadcountry": "SD", "Mainvoyage": 105, "code": "SD", "color": "#6e7f80", "enable_color": "#ffffff" },
+          { "loadcountry": "TR", "Mainvoyage": 2, "code": "TR", "color": "#9acd32", "enable_color": "#000000" },
+          { "loadcountry": "YE", "Mainvoyage": 2, "code": "YE", "color": "#0000ff", "enable_color": "#ffffff" }
+        ],
+        "num_stats": {
+          "count": { "Mainvoyage": 11, "Mainvoyage_perc": 0.15634 },
+          "null_count": { "Mainvoyage": 0, "Mainvoyage_perc": 0 },
+          "min": { "Mainvoyage": 1, "Mainvoyage_perc": 0.01421 },
+          "25%": { "Mainvoyage": 2, "Mainvoyage_perc": 0.02843 },
+          "50%": { "Mainvoyage": 105, "Mainvoyage_perc": 1.49233 },
+          "75%": { "Mainvoyage": 669, "Mainvoyage_perc": 9.50824 },
+          "max": { "Mainvoyage": 3609, "Mainvoyage_perc": 51.29335 },
+          "mean": { "Mainvoyage": 639.63636, "Mainvoyage_perc": 9.09091 },
+          "std": { "Mainvoyage": 1150.53277, "Mainvoyage_perc": 16.35209 },
+          "sum": { "Mainvoyage": 7036, "Mainvoyage_perc": 100 }
+        }
+      }
+    ],
+    "refresh_date": ""
+  }

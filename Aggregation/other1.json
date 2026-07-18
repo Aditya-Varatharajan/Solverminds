@@ -1,0 +1,45 @@
+{
+    "FOR": "Aggregation",
+    "data": [
+      {
+        "final_data": [
+          {
+            "name": "root",
+            "value": 2382,
+            "children": [
+              { "name": "A1S", "value": 556, "color": "#f10f06", "enable_color": "#ffffff" },
+              { "name": "B1K", "value": 586, "color": "#a23b49", "enable_color": "#ffffff" },
+              { "name": "B1S", "value": 82, "color": "#93697e", "enable_color": "#ffffff" },
+              { "name": "F1D", "value": 0, "color": "#9b6190", "enable_color": "#ffffff" },
+              { "name": "F1J", "value": 333, "color": "#c74375", "enable_color": "#ffffff" },
+              { "name": "F1Y", "value": 3, "color": "#ff55db", "enable_color": "#000000" },
+              { "name": "F2J", "value": 249, "color": "#ff6f61", "enable_color": "#ffffff" },
+              { "name": "F3J", "value": 0, "color": "#ca8542", "enable_color": "#ffffff" },
+              { "name": "J1H", "value": 201, "color": "#ff9c28", "enable_color": "#ffffff" },
+              { "name": "S1X", "value": 15, "color": "#ffc200", "enable_color": "#000000" },
+              { "name": "SPAN", "value": 83, "color": "#c8d437", "enable_color": "#000000" },
+              { "name": "WDKA", "value": 152, "color": "#88b04b", "enable_color": "#000000" },
+              { "name": "Z1Z", "value": 122, "color": "#6667ab", "enable_color": "#ffffff" }
+            ]
+          }
+        ],
+        "num_stats": {
+          "count": { "FT40_sum": 13, "FT40_sum_perc": 0.54576 },
+          "null_count": { "FT40_sum": 0, "FT40_sum_perc": 0 },
+          "min": { "FT40_sum": 0, "FT40_sum_perc": 0 },
+          "25%": { "FT40_sum": 15, "FT40_sum_perc": 0.62972 },
+          "50%": { "FT40_sum": 122, "FT40_sum_perc": 5.12175 },
+          "75%": { "FT40_sum": 249, "FT40_sum_perc": 10.4534 },
+          "max": { "FT40_sum": 586, "FT40_sum_perc": 24.60118 },
+          "mean": { "FT40_sum": 183.23077, "FT40_sum_perc": 7.69231 },
+          "std": { "FT40_sum": 200.25032, "FT40_sum_perc": 8.40681 },
+          "sum": { "FT40_sum": 2382, "FT40_sum_perc": 100 }
+        }
+      }
+    ],
+    "refresh_date": "",
+    "sales": [120, 150, 180, 200],
+    "prices": [25.50, 30.75, 28.90],
+    "categories": ["A", "B", "C"],
+    "metadata": {"version": 1.2, "active": true}
+  }

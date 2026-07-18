@@ -1,0 +1,117 @@
+{
+    "FOR": "Aggregation",
+    "data": [
+      {
+        "final_data": [
+          {
+            "Mainvoyage": 7,
+            "MainService": 7,
+            "FirstBound_FirstVoyage": ["E", "NR2526"]
+          },
+          {
+            "Mainvoyage": 1,
+            "MainService": 1,
+            "FirstBound_FirstVoyage": ["E", "NR2528"]
+          },
+          {
+            "Mainvoyage": 1,
+            "MainService": 1,
+            "FirstBound_FirstVoyage": ["W", "IR2528"]
+          },
+          {
+            "Mainvoyage": 1,
+            "MainService": 1,
+            "FirstBound_FirstVoyage": ["W", "PS2521"]
+          },
+          {
+            "Mainvoyage": 2,
+            "MainService": 2,
+            "FirstBound_FirstVoyage": ["E", "IG2520"]
+          },
+          {
+            "Mainvoyage": 6,
+            "MainService": 6,
+            "FirstBound_FirstVoyage": ["W", "IG2522"]
+          },
+          {
+            "Mainvoyage": 14,
+            "MainService": 14,
+            "FirstBound_FirstVoyage": ["W", "IR2524"]
+          },
+          {
+            "Mainvoyage": 2,
+            "MainService": 2,
+            "FirstBound_FirstVoyage": ["W", "IR2523"]
+          },
+          {
+            "Mainvoyage": 1,
+            "MainService": 1,
+            "FirstBound_FirstVoyage": ["W", "IG2519"]
+          },
+          {
+            "Mainvoyage": 3,
+            "MainService": 3,
+            "FirstBound_FirstVoyage": ["E", "NR2525"]
+          },
+          {
+            "Mainvoyage": 2,
+            "MainService": 2,
+            "FirstBound_FirstVoyage": ["W", "NR2532"]
+          },
+          {
+            "Mainvoyage": 7,
+            "MainService": 7,
+            "FirstBound_FirstVoyage": ["E", "IG2522"]
+          },
+          {
+            "Mainvoyage": 2,
+            "MainService": 2,
+            "FirstBound_FirstVoyage": ["W", "IR2525"]
+          },
+          {
+            "Mainvoyage": 10,
+            "MainService": 10,
+            "FirstBound_FirstVoyage": ["E", "IR2522"]
+          },
+          {
+            "Mainvoyage": 1,
+            "MainService": 1,
+            "FirstBound_FirstVoyage": ["W", "IG2524"]
+          },
+          {
+            "Mainvoyage": 1,
+            "MainService": 1,
+            "FirstBound_FirstVoyage": ["W", "FJMY01"]
+          },
+          {
+            "Mainvoyage": 8,
+            "MainService": 8,
+            "FirstBound_FirstVoyage": ["W", "NR2530"]
+          },
+          {
+            "Mainvoyage": 2,
+            "MainService": 2,
+            "FirstBound_FirstVoyage": ["W", "IR2406"]
+          },
+          {
+            "Mainvoyage": 2,
+            "MainService": 2,
+            "FirstBound_FirstVoyage": ["E", "NR2527"]
+          },
+          {
+            "Mainvoyage": 7,
+            "MainService": 7,
+            "FirstBound_FirstVoyage": ["W", "NR2526"]
+          }
+        ],
+        "hierarchy": [
+          {
+            "parent": "24",
+            "child": ["Mainvoyage", "MainService"],
+            "index": "FirstBound_FirstVoyage"
+          }
+        ]
+      }
+    ],
+    "refresh_date": ""
+  }

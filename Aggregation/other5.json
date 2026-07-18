@@ -1,0 +1,39 @@
+{
+  "FOR": "Aggregation",
+  "data": [
+    {
+      "color_codes": ["#5d8aa8", "#ffbf00", "#ff033e", "#008000", "#4b0082", "#2c1608", "#ff9966", "#00ffff", "#fdee00", "#6e7f80"],
+      "enable_color": ["#ffffff", "#000000", "#ffffff", "#ffffff", "#ffffff", "#ffffff", "#000000", "#000000", "#000000", "#ffffff"],
+      "final_data": [
+        { "id": "(6503.8, 7587.6)", "Mainvoyage_count": 597 },
+        { "id": "(4336.2, 5420.0)", "Mainvoyage_count": 628 },
+        { "id": "(1084.8, 2168.6)", "Mainvoyage_count": 635 },
+        { "id": "(3252.4, 4336.2)", "Mainvoyage_count": 644 },
+        { "id": "(5420.0, 6503.8)", "Mainvoyage_count": 656 },
+        { "id": "(8671.4, 9755.2)", "Mainvoyage_count": 729 },
+        { "id": "(7587.6, 8671.4)", "Mainvoyage_count": 735 },
+        { "id": "(9755.2, 10839.0)", "Mainvoyage_count": 792 },
+        { "id": "(2168.6, 3252.4)", "Mainvoyage_count": 806 },
+        { "id": "(1.0, 1084.8)", "Mainvoyage_count": 814 }
+      ],
+      "num_stats": {
+        "count": { "Mainvoyage_count": 10, "Mainvoyage_count_perc": 0.14213 },
+        "min": { "Mainvoyage_count": 597, "Mainvoyage_count_perc": 8.48493 },
+        "25%": { "Mainvoyage_count": 635, "Mainvoyage_count_perc": 9.02501 },
+        "50%": { "Mainvoyage_count": 729, "Mainvoyage_count_perc": 10.361 },
+        "75%": { "Mainvoyage_count": 792, "Mainvoyage_count_perc": 11.2564 },
+        "max": { "Mainvoyage_count": 814, "Mainvoyage_count_perc": 11.56907 },
+        "mean": { "Mainvoyage_count": 703.6, "Mainvoyage_count_perc": 10 },
+        "std": { "Mainvoyage_count": 81.46056, "Mainvoyage_count_perc": 1.15777 },
+        "sum": { "Mainvoyage_count": 7036, "Mainvoyage_count_perc": 100 },
+        "null_count": { "Mainvoyage_count": 0, "Mainvoyage_count_perc": 0 }
+      },
+      "unique_values": [
+        "(1.0, 1084.8)", "(1084.8, 2168.6)", "(2168.6, 3252.4)", "(3252.4, 4336.2)",
+        "(4336.2, 5420.0)", "(5420.0, 6503.8)", "(6503.8, 7587.6)", "(7587.6, 8671.4)",
+        "(8671.4, 9755.2)", "(9755.2, 10839.0)"
+      ]
+    }
+  ],
+  "refresh_date": ""
+}
